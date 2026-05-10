@@ -1,0 +1,24 @@
+# Arduino / Firmware compilation artifacts
+**/build/
+**/bin/
+**/sketch/
+*.hex
+*.elf
+*.o
+*.d
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Operating System Files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Application backup files
+*.bak
+*~
+*.tmp
+*.temp

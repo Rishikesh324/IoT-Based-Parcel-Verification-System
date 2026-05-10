@@ -1,0 +1,361 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%
+% Welcome to Overleaf --- just edit your LaTeX on the left,
+% and we'll compile it for you on the right. If you open the
+% 'Share' menu, you can invite other users to edit at the same
+% time. See www.overleaf.com/learn for more info. Enjoy!
+%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[10pt]{report}
+\usepackage{blindtext}
+
+\usepackage{times}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{sectsty}
+\usepackage{float}
+\usepackage{array}
+\usepackage[backend=biber,bibencoding=latin1]{biblatex}
+\chapterfont{\centering}
+\usepackage{enumitem}
+\usepackage{enumerate}
+\usepackage{listings}
+\usepackage{color}
+\usepackage{ragged2e}
+\usepackage{setspace}
+\usepackage[headheight=0pt,headsep=0pt]{geometry}
+\definecolor{dkgreen}{rgb}{0,0.6,0}
+\definecolor{gray}{rgb}{0.5,0.5,0.5}
+\definecolor{mauve}{rgb}{0.58,0,0.82}
+
+\makeatletter
+\def\@makechapterhead#1{%
+  %%%%\vspace*{50\p@}% %%% removed!
+  {\parindent \z@ \centering\normalfont
+    \ifnum \c@secnumdepth >\m@ne
+        \huge\bfseries \@chapapp\space \thechapter
+        \par\nobreak
+        \vskip 20\p@
+    \fi
+    \interlinepenalty\@M
+    \Huge \bfseries #1\par\nobreak
+    \vskip 40\p@
+  }}
+\def\@makeschapterhead#1{%
+  %%%%%\vspace*{50\p@}% %%% removed!
+  {\parindent \z@ \centering
+    \normalfont
+    \interlinepenalty\@M
+    \Huge \bfseries  #1\par\nobreak
+    \vskip 40\p@
+  }}
+\makeatother
+
+
+ 
+\lstset{ %
+  language=Java,                % the language of the code
+  basicstyle=\footnotesize,           % the size of the fonts that are used for the code
+  numbers=left,                   % where to put the line-numbers
+  numberstyle=\tiny\color{gray},  % the style that is used for the line-numbers
+  stepnumber=1,                   % each line is numbered
+  numbersep=5pt,                  % how far the line-numbers are from the code
+  backgroundcolor=\color{white},      % choose the background color. You must add \usepackage{color}
+  showspaces=false,               % show spaces adding particular underscores
+  showstringspaces=false,         % underline spaces within strings
+  showtabs=false,                 % show tabs within strings adding particular underscores
+  frame=single,                   % adds a frame around the code
+  rulecolor=\color{black},        % if not set, the frame-color may be changed on line-breaks within not-black text (e.g. commens (green here))
+  tabsize=2,                      % sets default tabsize to 2 spaces
+  captionpos=b,                   % sets the caption-position to bottom
+  breaklines=true,                % sets automatic line breaking
+  breakatwhitespace=false,        % sets if automatic breaks should only happen at whitespace
+  title=\lstname,                   % show the filename of files included with \lstinputlisting;
+                                  % also try caption instead of title
+  keywordstyle=\color{blue},          % keyword style
+  commentstyle=\color{dkgreen},       % comment style
+  stringstyle=\color{mauve},         % string literal style
+  escapeinside={\%}{)},            % if you want to add a comment within your code
+  morekeywords={*,...}               % if you want to add more keywords to the set
+}
+\geometry{a4paper,total={180mm,250mm},left=20mm,top=20mm, right=20mm}
+
+\thispagestyle{empty}
+\begin{document}
+\newpage
+\begin{center}
+\thispagestyle{empty}
+\LARGE{\textsc {\textbf{\textcolor{blue}{PROJECT TITLE}}}}\\[0.2cm]
+\vspace{0.2cm}
+\Large{\textit{\textcolor{blue}{\\Project report submitted \\in partial fulfillment of the requirement
+for award of the degree of}}}\\[0.3cm]
+\Large{\textbf{\textcolor{blue}{\\Bachelor of Technology\\in \\Computer Science \& Engineering}}}
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{blue}{\\By}}}\\[0.5cm]
+\begin{table}[h]
+\centering
+\Large{\textcolor{blue}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+STUDENT NAME 1 & & (REGISTER NO)\\STUDENT NAME 2 & & (REGISTER NO)\\STUDENT NAME 3 & & (REGISTER NO)\\STUDENT NAME 4 & & (REGISTER NO)\\
+\end{tabular}}
+\end{table}
+\begin{table}[h]
+\centering
+\large{\textcolor{blue}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+10212CS229 IOT AND CLOUD COMPUTING\\
+\end{tabular}}
+\end{table}
+\begin{table}[h]
+\centering
+\large{\textcolor{blue}{
+\begin{tabular}{>{\bfseries}lc>{\bfseries}r}
+WINTER 2025-2026\\
+\end{tabular}}
+\end{table}
+
+
+\vspace{0.5cm}
+\large{\textit{\textcolor{blue}{Under the guidance of}}}\\
+\large{\textit{\textcolor{blue}{Dr. S. VASUDEVAN, Ph.D.,\\
+Assistant Professor}
+}}\\
+\vspace{0.5cm}
+\includegraphics[scale=0.2]{Vel Tech Logo.png}\\
+\large{\textbf{\textcolor{blue}{DEPARTMENT OF COMPUTER SCIENCE \& ENGINEERING}}}\\
+
+\large{\textbf{\textcolor{blue}{SCHOOL OF COMPUTING}}}\\
+\vspace{0.5cm}
+\Large{\textbf{\textcolor{blue}{VEL TECH RANGARAJAN DR. SAGUNTHALA R\&D INSTITUTE OF
+SCIENCE AND TECHNOLOGY\\
+\vspace{0.5cm}
+(Deemed to be University Estd u/s 3 of UGC Act,
+1956)}}}\\\Large{\textbf{\textcolor{blue}{Accredited by NAAC with A++ Grade}}}\\
+\large{\textbf{\textcolor{blue}{CHENNAI 600 062, TAMILNADU, INDIA}}}
+\large{\textbf{\textcolor{blue}{\\April, 2026}}}\\
+\end{center}
+
+%CERTIFICATE
+\newpage
+\pagenumbering{roman}
+\begin{center}
+{\Huge \textbf{CERTIFICATE}}\\[1cm]
+\end{center}
+\linespread{1.5}
+\large{It is certified that the work contained in the project report titled "PROJECT-TITLE (IN CAPITAL
+LETTER)" by "STUDENT NAME 1 & (REGISTER NO), STUDENT NAME 2 & (REGISTER NO), STUDENT NAME 3 & (REGISTER NO)" has been carried out under my supervision and that this work has not
+been submitted elsewhere for a degree.}
+\vspace{1.5cm}
+\begin{flushright}
+\textbf{Signature of Supervisor\\Dr. S. VASUDEVAN, Ph.D., Assistant Professor\\Computer Science \&
+Engineering\\School of Computing\\Vel Tech Rangarajan Dr.Sagunthala R\&D\\Institute of Science \&
+Technology\\April, 2026}\\[2.0cm]
+
+
+\end{flushright}
+\begin{flushleft}
+\textbf{Signature of Head of the Department\hfill\textbf{Signature of Dean}\\\\Computer
+Science \& Engineering\hfill\textbf{Prof. Dr. S P. CHOKKALINGAM}\\School of Computing\hfill\textbf{School of Computing}\\Vel Tech Rangarajan Dr. Sagunthala R\&D\hfill\textbf{Vel Tech Rangarajan Dr. Sagunthala R\&D}\\Institute of
+Science \& Technology\hfill\textbf{Institute of
+Science \& Technology}\\April, 2026\hfill\textbf{April, 2026}\\\hfill\textbf{}\\}\hfill\textbf{}\\\
+\end{flushleft}
+
+%declaration
+\newpage
+\begin{center}
+\Huge \textbf{DECLARATION}
+\end{center}
+\linespread{1.5}
+\large{
+ We declare that this written submission represents my ideas in our own words and where others' ideas or words have been included, we have adequately cited and referenced the original sources. We also declare that we have adhered to all principles of academic honesty and integrity and have not misrepresented or fabricated or falsified any idea/data/fact/source in our submission. We understand that any violation of the above will be cause for disciplinary action by the Institute and can also evoke penal action from the sources which have thus not been properly cited or from whom proper permission has not been taken when needed.}
+\vspace{2.0cm}
+\begin{flushright}
+(Signature)\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+(Signature)\\
+\large{(STUDENT NAME2(IN CAPITAL LETTER)}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+(Signature)\\
+\large{(STUDENT NAME3(IN CAPITAL LETTER)}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+(Signature)\\
+\large{(STUDENT NAME4(IN CAPITAL LETTER)}\\
+\large{Date:\hspace*{1.0cm}/\hspace*{1.0cm}/}\\[2.0cm]
+\end{flushright}
+\newpage
+
+%approval sheet
+\newpage
+\begin{center}
+\Huge\textbf{APPROVAL SHEET}\\
+\end{center}
+\linespread{1.5}
+\large{
+
+{This project report entitled (PROJECT TITLE (IN CAPITAL LETTERS)) by (STUDENT NAME1 (REGISTER NO), (STUDENT NAME2 (REGISTER NO), (STUDENT NAME3 (REGISTER NO) is approved for the degree of B.Tech in Computer Science \& Engineering.}\\}
+\justifying{
+
+
+
+\vspace{4.0cm}
+
+\begin{flushleft}
+\Large \textbf{Examiners} \hfill \Large \textbf{Handling faculty}\\
+\Large \textbf{1.} \hfill \Large \textbf{Dr. S. VASUDEVAN, Ph.D.,}\\
+\end{flushleft}
+\Large \textbf{2.} 
+\vspace{4.0cm}
+\begin{flushleft}
+\large{\textbf{Date:\hspace*{1.0cm}/\hspace*{2.0cm}/}}\\
+\large{\textbf{Place:}}
+\end{flushleft}
+
+%ABSTRACT
+\newpage
+\vspace{0.5mm}
+\begin{center}
+\Large{\textbf{ABSTRACT}}
+\end{center}
+
+\begin{center}
+
+\addtocontents{toc}{~\hfill\textbf{Page.No}\par}
+\addcontentsline{toc}{chapter}{ABSTRACT}
+\addtocontents{toc}{\protect\thispagestyle{empty}}
+\end{center}
+\large\vspace{-3em}
+{\paragraph\\ Our aim is to design and develop a web based system for a car rental
+company. This system enables admin to rent a car that can be used by
+a customer on payment basis .The car information can be added to
+the system or existing car information can be edited or deleted too by
+the administrator .Hence this system enhances the car and customer
+management and provides customer satisfaction their by maintaining
+customer retention.The motivation behind this research is the growing
+popularity of web-based systems and the need to explore that industries could tap into to enhance their services to the customers. This
+paper described a notification-based content alert and web-based system using . It was specifically developed for the alert notification to
+the customers about the car rental information, and the availability of
+the car reserved. The main purpose of developing car rental system is
+to reduce the cost and time consumed, which is beneficial to the car
+rental agencies and customers
+}\\
+
+\noindent \textbf{Keywords:} 
+\textbf{}
+
+
+%list of figure
+\newpage
+
+\renewcommand*\listfigurename{LIST OF FIGURES}
+\addcontentsline{toc}{chapter}{LIST OF FIGURES}
+\listoffigures
+\newpage
+\renewcommand{\listtablename}{LIST OF TABLES}
+\addcontentsline{toc}{chapter}{LIST OF TABLES}
+\listoftables
+
+%list of abbreviation
+\newpage
+\newlist{abbrv}{itemize}{1}
+\setlist[abbrv,1]{label=,labelwidth=1in,align=parleft,itemsep=0.1\baselineskip,leftmargin=!}
+ 
+\chapter*{LIST OF ACRONYMS AND ABBREVIATIONS}
+\chaptermark{LIST OF ACRONYMS AND ABBREVIATIONS}
+\addcontentsline{toc}{chapter}{LIST OF ACRONYMS AND ABBREVIATIONS}
+\begin{abbrv}
+ \item[abbr] Abbreviation
+\item[abbr] Abbreviation
+\end{abbrv}
+\newpage
+\renewcommand\contentsname{TABLE OF CONTENTS}
+%\addtocontents{toc}{\textbf{CONTENT} \hfill \textbf{PAGE NO.}}
+\tableofcontents
+\addtocontents{toc}{\protect\pagestyle{empty}}
+\thispagestyle{empty}
+
+%introduction
+\chapter{INTRODUCTION}
+
+
+
+\pagenumbering{arabic}
+\large\section{Introduction}
+\linespread{1.5}
+\section{Aim of the Project}
+\section{Project Domain}
+\section{Scope of the Project}
+
+
+%literature review
+\chapter{REQUIREMENT SPECIFICATION}
+\section{Hardware Specification}
+\section{Software Specification}
+
+
+\linespread{1.5}
+
+\chapter{MODULES }
+\linespread{1.5}
+\section{Sensor Integration \& Data Collection}
+\begin{figure}[H]
+  \centering
+    \includegraphics[height= 7cm, width=15cm]{images/Capture1.JPG}
+  \caption{\textbf{Architecture Diagram}}
+\end{figure}
+ Description
+\section{Data Processing}
+\subsection{Input}
+\begin{figure}[H]
+  \centering
+    \includegraphics[height= 10cm, width=15cm]{images/Capture3.JPG}
+  \caption{\textbf{Input }}
+\end{figure}
+\section{Communication \& Alerts}
+\subsection{If you need Subsection}
+\section{User Interface \& Manual Control}
+
+
+ 
+
+\chapter{TESTING}
+\linespread{1.5}
+\large{\paragraph{}}
+
+\section{Testing}
+\subsection{Unit testing}
+\subsection{Integration Testing}
+
+
+
+\begin{figure}[H]
+  \centering
+    \includegraphics[height= 18cm, width=17cm]{images/s4.png}
+  \caption{\textbf{Test Image}}
+\end{figure}
+
+
+\chapter{RESULTS AND DISCUSSIONS}
+\linespread{1.5}
+
+\section{Results Overview}
+\section{Data and Observation }
+
+
+
+\chapter{CONCLUSION AND FUTURE ENHANCEMENTS}
+\linespread{1.5}
+\section{Conclusion}
+
+\section{Future Enhancements}
+
+
+
+\chapter{SOURCE CODE}
+
+\chapter{SCREENSHOTS}
+
+\addcontentsline{toc}{chapter}{REFERENCES}
+\renewcommand\bibname{References}
+
+
+\end{document}
